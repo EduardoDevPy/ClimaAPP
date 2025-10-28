@@ -33,8 +33,12 @@ Interface simples e responsiva
 
 ## Prévia do Aplicativo
 
+<img width="315" height="377" alt="Preview" src="https://github.com/user-attachments/assets/00df29fc-aeb4-416c-aca3-d20c91efee42" />
+
+
 🧑‍💻 Autor
 
 Eduardo Vieira
  Desenvolvido como parte dos estudos em Python e APIs
+
 
